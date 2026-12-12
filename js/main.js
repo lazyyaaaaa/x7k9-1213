@@ -27,7 +27,6 @@ window.onload = function () {
         content.signature = result.signature;
         content.body = result.body;
         content.sign = getPureStr(content.signature).pxWidth('18px Satisfy, serif');
-        document.title = result.title;
         $('#recipient').append(result.recipient);
         $('#flipback').text(result.sender);
         if (result.bgm) { $('#music').attr('src', result.bgm); }
